@@ -1,10 +1,10 @@
 Package: com.ps.tapvideoconfig
 Name: TapVideoConfig
-Depends: mobilesubstrate, firmware (>= 11.0)
+Depends: mobilesubstrate, firmware (>= 11.0), firmware (<< 26.0)
 Conflicts: com.spicat.tapvideoconfig
 Replaces: com.spicat.tapvideoconfig
 Provides: com.spicat.tapvideoconfig
-Version: 1.0.4
+Version: 1.0.5
 Architecture: iphoneos-arm
 Description: Changes video configuration directly in iOS Camera app.
 Maintainer: PoomSmart
